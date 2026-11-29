@@ -1,0 +1,35 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 09: round 1 uses a binary semaphore, round 2 uses a mutex.
+[SIM] Compare the "GOT the lock after ... ms" lines.
+
+[     0 ms][APP     ] round 1 = binary semaphore (NO priority inheritance)
+[     0 ms][APP     ] round 2 = mutex (WITH priority inheritance)
+[     2 ms][REC     ] nested take, depth=3
+[     2 ms][REC     ] nested take, depth=2
+[     2 ms][REC     ] nested take, depth=1
+[     2 ms][REC     ] nested give, depth=1
+[     2 ms][REC     ] nested give, depth=2
+[     2 ms][REC     ] nested give, depth=3
+[     2 ms][DIR     ] ===== ROUND 1: semaphore =====
+[   102 ms][L       ] [semaphore] got the lock, working 400 ms
+[   202 ms][H       ] [semaphore] want the lock NOW (highest priority)
+[   252 ms][M       ] [semaphore] busy loop START (I do not need the lock)
+[   752 ms][M       ] [semaphore] busy loop END
+[   753 ms][H       ] [semaphore] GOT the lock after 551 ms  <-- compare the two rounds
+[   754 ms][L       ] [semaphore] released the lock
+[  2002 ms][DIR     ] ===== ROUND 2: mutex =====
+[  2102 ms][L       ] [mutex] got the lock, working 400 ms
+[  2202 ms][H       ] [mutex] want the lock NOW (highest priority)
+[  2502 ms][H       ] [mutex] GOT the lock after 300 ms  <-- compare the two rounds
+[  2503 ms][M       ] [mutex] busy loop START (I do not need the lock)
+[  3004 ms][M       ] [mutex] busy loop END
+[  3008 ms][L       ] [mutex] released the lock
+[  4006 ms][DIR     ] Done. Mutex makes HIGH wait much less. See docs/09.
+
+[SIM] ----------------------------------------------------------
+[SIM] 6000 ms (simulated) elapsed, simulation finished. Bye!

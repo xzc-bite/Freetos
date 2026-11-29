@@ -1,0 +1,100 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 03: watch task states, time slicing, suspend/resume.
+[SIM] At ~3s printer is suspended, at ~6s it is resumed.
+
+[     0 ms][APP     ] 3 tasks created (prio 2 / 2 / 4), scheduler not started yet
+[     2 ms][MON     ] started, I am the highest priority task
+[     2 ms][MON     ] cycle 1 | blink=Ready     printer=Ready    
+[     2 ms][BLINK   ] started, prio=2
+[     2 ms][BLINK   ] slice demo, line 1
+[     4 ms][BLINK   ] slice demo, line 2
+[     8 ms][BLINK   ] slice demo, line 3
+[    12 ms][BLINK   ] slice demo, line 4
+[    13 ms][PRINT   ] started, SAME priority as blink -> time slicing
+[    13 ms][PRINT   ] slice demo, line 1
+[    14 ms][BLINK   ] slice demo, line 5
+[    15 ms][PRINT   ] slice demo, line 2
+[    16 ms][LED     ] ON     [*]
+[    16 ms][BLINK   ] toggle #1
+[    17 ms][PRINT   ] slice demo, line 3
+[    19 ms][PRINT   ] slice demo, line 4
+[    21 ms][PRINT   ] slice demo, line 5
+[    23 ms][PRINT   ] round 1, line 1
+[    26 ms][PRINT   ] round 1, line 2
+[    29 ms][PRINT   ] round 1, line 3
+[   516 ms][LED     ] OFF    [ ]
+[   516 ms][BLINK   ] toggle #2
+[   732 ms][PRINT   ] round 2, line 1
+[   735 ms][PRINT   ] round 2, line 2
+[   738 ms][PRINT   ] round 2, line 3
+[  1002 ms][MON     ] cycle 2 | blink=Blocked   printer=Blocked  
+[  1016 ms][LED     ] ON     [*]
+[  1016 ms][BLINK   ] toggle #3
+[  1441 ms][PRINT   ] round 3, line 1
+[  1444 ms][PRINT   ] round 3, line 2
+[  1447 ms][PRINT   ] round 3, line 3
+[  1516 ms][LED     ] OFF    [ ]
+[  1516 ms][BLINK   ] toggle #4
+[  2002 ms][MON     ] cycle 3 | blink=Blocked   printer=Blocked  
+[  2002 ms][MON     ] >>> vTaskSuspend(printer): it freezes immediately
+[  2016 ms][LED     ] ON     [*]
+[  2016 ms][BLINK   ] toggle #5
+[  2516 ms][LED     ] OFF    [ ]
+[  2516 ms][BLINK   ] toggle #6
+[  3006 ms][MON     ] cycle 4 | blink=Blocked   printer=Suspended
+[  3016 ms][LED     ] ON     [*]
+[  3017 ms][BLINK   ] toggle #7
+[  3518 ms][LED     ] OFF    [ ]
+[  3518 ms][BLINK   ] toggle #8
+[  4012 ms][MON     ] cycle 5 | blink=Blocked   printer=Suspended
+[  4018 ms][LED     ] ON     [*]
+[  4020 ms][BLINK   ] toggle #9
+[  4522 ms][LED     ] OFF    [ ]
+[  4523 ms][BLINK   ] toggle #10
+[  5015 ms][MON     ] cycle 6 | blink=Blocked   printer=Suspended
+[  5018 ms][MON     ] >>> vTaskResume(printer): back to work
+[  5021 ms][PRINT   ] round 4, line 1
+[  5023 ms][LED     ] ON     [*]
+[  5023 ms][BLINK   ] toggle #11
+[  5029 ms][PRINT   ] round 4, line 2
+[  5035 ms][PRINT   ] round 4, line 3
+[  5525 ms][LED     ] OFF    [ ]
+[  5525 ms][BLINK   ] toggle #12
+[  5739 ms][PRINT   ] round 5, line 1
+[  5744 ms][PRINT   ] round 5, line 2
+[  5748 ms][PRINT   ] round 5, line 3
+[  6023 ms][MON     ] cycle 7 | blink=Blocked   printer=Blocked  
+[  6029 ms][LED     ] ON     [*]
+[  6029 ms][BLINK   ] toggle #13
+[  6455 ms][PRINT   ] round 6, line 1
+[  6462 ms][PRINT   ] round 6, line 2
+[  6466 ms][PRINT   ] round 6, line 3
+[  6530 ms][LED     ] OFF    [ ]
+[  6533 ms][BLINK   ] toggle #14
+[  7028 ms][MON     ] cycle 8 | blink=Blocked   printer=Blocked  
+[  7035 ms][LED     ] ON     [*]
+[  7036 ms][BLINK   ] toggle #15
+[  7173 ms][PRINT   ] round 7, line 1
+[  7177 ms][PRINT   ] round 7, line 2
+[  7183 ms][PRINT   ] round 7, line 3
+[  7537 ms][LED     ] OFF    [ ]
+[  7539 ms][BLINK   ] toggle #16
+[  7886 ms][PRINT   ] round 8, line 1
+[  7892 ms][PRINT   ] round 8, line 2
+[  7896 ms][PRINT   ] round 8, line 3
+[  8033 ms][MON     ] cycle 9 | blink=Blocked   printer=Blocked  
+[  8041 ms][LED     ] ON     [*]
+[  8044 ms][BLINK   ] toggle #17
+[  8547 ms][LED     ] OFF    [ ]
+[  8551 ms][BLINK   ] toggle #18
+[  8601 ms][PRINT   ] round 9, line 1
+[  8605 ms][PRINT   ] round 9, line 2
+[  8609 ms][PRINT   ] round 9, line 3
+
+[SIM] ----------------------------------------------------------
+[SIM] 9000 ms (simulated) elapsed, simulation finished. Bye!

@@ -1,0 +1,27 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 14: compare shared counter results in 3 phases.
+
+[     0 ms][APP     ] phase 1 = no protection, 2 = critical section, 3 = suspend all
+[    19 ms][RESULT  ] phase 1 (no protection): shared=500, expected=1000 -> WRONG (lost updates)
+[    21 ms][PRIO    ] my current priority = 1
+[   223 ms][RESULT  ] phase 2 (critical section): shared=1000, expected=1000 -> OK
+[   223 ms][DIR     ] vTaskPrioritySet(prio, 6) done
+[   424 ms][RESULT  ] phase 3 (suspend all): shared=1000, expected=1000 -> OK
+[   621 ms][PRIO    ] my current priority = 6
+[   625 ms][DIR     ] Done. Prefer a mutex (docs/09) for long shared-resource access.
+[  1221 ms][PRIO    ] my current priority = 6
+[  1821 ms][PRIO    ] my current priority = 6
+[  2421 ms][PRIO    ] my current priority = 6
+[  3024 ms][PRIO    ] my current priority = 6
+[  3627 ms][PRIO    ] my current priority = 6
+[  4232 ms][PRIO    ] my current priority = 6
+[  4836 ms][PRIO    ] my current priority = 6
+[  5443 ms][PRIO    ] my current priority = 6
+
+[SIM] ----------------------------------------------------------
+[SIM] 6000 ms (simulated) elapsed, simulation finished. Bye!

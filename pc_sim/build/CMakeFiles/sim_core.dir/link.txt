@@ -1,0 +1,2 @@
+D:\MinGW\mingw64\bin\ar.exe qc libsim_core.a CMakeFiles/sim_core.dir/sim_core.c.obj CMakeFiles/sim_core.dir/sim_bsp/bsp_led.c.obj CMakeFiles/sim_core.dir/sim_bsp/bsp_key.c.obj CMakeFiles/sim_core.dir/sim_bsp/bsp_debug.c.obj CMakeFiles/sim_core.dir/sim_bsp/bsp_uart.c.obj CMakeFiles/sim_core.dir/sim_bsp/bsp_irq_timer.c.obj
+D:\MinGW\mingw64\bin\ranlib.exe libsim_core.a

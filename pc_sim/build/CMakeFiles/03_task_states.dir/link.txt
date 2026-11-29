@@ -1,0 +1,3 @@
+D:\cmake-4.3.3-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\03_task_states.dir/objects.a
+D:\MinGW\mingw64\bin\ar.exe qc CMakeFiles\03_task_states.dir/objects.a @CMakeFiles\03_task_states.dir\objects1.rsp
+D:\MinGW\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\03_task_states.dir/objects.a -Wl,--no-whole-archive -o D:\Freetos\pc_sim\bin\03_task_states.exe -Wl,--out-implib,lib03_task_states.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\03_task_states.dir\linkLibs.rsp

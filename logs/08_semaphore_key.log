@@ -1,0 +1,83 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 08: rapid key presses show that a binary semaphore loses events.
+[SIM] PRODUCER/CONSUMER show a counting semaphore saturating at 5.
+
+[     0 ms][APP     ] binary semaphore (key events) + counting semaphore (tokens) ready
+[     2 ms][WORKER  ] started, blocked until a key event arrives
+[     2 ms][PRODUCER] give #1 -> ok, count=1
+[     2 ms][CONSUMER] take #1, remaining=0
+[   204 ms][PRODUCER] give #2 -> ok, count=1
+[   404 ms][PRODUCER] give #3 -> ok, count=2
+[   604 ms][PRODUCER] give #4 -> ok, count=3
+[   702 ms][CONSUMER] take #2, remaining=2
+[   804 ms][PRODUCER] give #5 -> ok, count=3
+[SIM] key    : pressed
+[  1004 ms][PRODUCER] give #6 -> ok, count=4
+[  1010 ms][WORKER  ] key event #1 (ISR sent 1), slow work starts
+[SIM] key    : released
+[SIM] key    : pressed
+[SIM] key    : released
+[SIM] key    : pressed
+[  1204 ms][PRODUCER] give #7 -> ok, count=5
+[SIM] key    : released
+[  1310 ms][WORKER  ] key event #2 (ISR sent 3), slow work starts
+[  1402 ms][CONSUMER] take #3, remaining=4
+[  1404 ms][PRODUCER] give #8 -> ok, count=5
+[  1604 ms][PRODUCER] give #9 -> FULL (overflow!), count=5
+[  1804 ms][PRODUCER] give #10 -> FULL (overflow!), count=5
+[  2004 ms][PRODUCER] give #11 -> FULL (overflow!), count=5
+[  2102 ms][CONSUMER] take #4, remaining=4
+[  2204 ms][PRODUCER] give #12 -> ok, count=5
+[  2404 ms][PRODUCER] give #13 -> FULL (overflow!), count=5
+[  2604 ms][PRODUCER] give #14 -> FULL (overflow!), count=5
+[  2802 ms][CONSUMER] take #5, remaining=4
+[  2804 ms][PRODUCER] give #15 -> ok, count=5
+[  3007 ms][PRODUCER] give #16 -> FULL (overflow!), count=5
+[SIM] key    : pressed
+[  3012 ms][WORKER  ] key event #3 (ISR sent 4), slow work starts
+[SIM] key    : released
+[  3209 ms][PRODUCER] give #17 -> FULL (overflow!), count=5
+[  3413 ms][PRODUCER] give #18 -> FULL (overflow!), count=5
+[  3507 ms][CONSUMER] take #6, remaining=4
+[  3620 ms][PRODUCER] give #19 -> ok, count=5
+[  3822 ms][PRODUCER] give #20 -> FULL (overflow!), count=5
+[  4023 ms][PRODUCER] give #21 -> FULL (overflow!), count=5
+[  4212 ms][CONSUMER] take #7, remaining=4
+[  4227 ms][PRODUCER] give #22 -> ok, count=5
+[  4430 ms][PRODUCER] give #23 -> FULL (overflow!), count=5
+[SIM] key    : pressed
+[  4612 ms][WORKER  ] key event #4 (ISR sent 5), slow work starts
+[  4632 ms][PRODUCER] give #24 -> FULL (overflow!), count=5
+[SIM] key    : released
+[  4836 ms][PRODUCER] give #25 -> FULL (overflow!), count=5
+[  4916 ms][CONSUMER] take #8, remaining=4
+[  5039 ms][PRODUCER] give #26 -> ok, count=5
+[  5243 ms][PRODUCER] give #27 -> FULL (overflow!), count=5
+[  5445 ms][PRODUCER] give #28 -> FULL (overflow!), count=5
+[  5616 ms][CONSUMER] take #9, remaining=4
+[  5646 ms][PRODUCER] give #29 -> ok, count=5
+[  5848 ms][PRODUCER] give #30 -> FULL (overflow!), count=5
+[  6053 ms][PRODUCER] give #31 -> FULL (overflow!), count=5
+[SIM] key    : pressed
+[  6216 ms][WORKER  ] key event #5 (ISR sent 6), slow work starts
+[  6255 ms][PRODUCER] give #32 -> FULL (overflow!), count=5
+[SIM] key    : released
+[  6318 ms][CONSUMER] take #10, remaining=4
+[  6457 ms][PRODUCER] give #33 -> ok, count=5
+[  6660 ms][PRODUCER] give #34 -> FULL (overflow!), count=5
+[  6863 ms][PRODUCER] give #35 -> FULL (overflow!), count=5
+[  7021 ms][CONSUMER] take #11, remaining=4
+[  7065 ms][PRODUCER] give #36 -> ok, count=5
+[  7267 ms][PRODUCER] give #37 -> FULL (overflow!), count=5
+[  7474 ms][PRODUCER] give #38 -> FULL (overflow!), count=5
+[  7675 ms][PRODUCER] give #39 -> FULL (overflow!), count=5
+[  7722 ms][CONSUMER] take #12, remaining=4
+[  7878 ms][PRODUCER] give #40 -> ok, count=5
+
+[SIM] ----------------------------------------------------------
+[SIM] 8000 ms (simulated) elapsed, simulation finished. Bye!

@@ -1,0 +1,3 @@
+D:\cmake-4.3.3-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\11_task_notify.dir/objects.a
+D:\MinGW\mingw64\bin\ar.exe qc CMakeFiles\11_task_notify.dir/objects.a @CMakeFiles\11_task_notify.dir\objects1.rsp
+D:\MinGW\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\11_task_notify.dir/objects.a -Wl,--no-whole-archive -o D:\Freetos\pc_sim\bin\11_task_notify.exe -Wl,--out-implib,lib11_task_notify.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\11_task_notify.dir\linkLibs.rsp

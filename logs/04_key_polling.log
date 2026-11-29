@@ -1,0 +1,79 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 04: 4 simulated key presses; watch POLL / BUSY / BEAT.
+[SIM] During BUSY busy-wait, the low-priority BEAT stops printing.
+
+[     0 ms][APP     ] 3 tasks created; key presses are scripted by app_sim.c
+[     2 ms][POLL    ] started: read key every 20 ms, debounce=3 samples
+[     2 ms][BEAT    ] alive #1 (lowest priority)
+[   202 ms][BEAT    ] alive #2 (lowest priority)
+[   402 ms][BEAT    ] alive #3 (lowest priority)
+[   602 ms][BEAT    ] alive #4 (lowest priority)
+[   803 ms][BEAT    ] alive #5 (lowest priority)
+[SIM] key    : pressed
+[  1003 ms][BEAT    ] alive #6 (lowest priority)
+[  1043 ms][LED     ] ON     [*]
+[  1043 ms][POLL    ] KEY PRESSED #1 -> LED toggled
+[SIM] key    : released
+[  1123 ms][POLL    ] key released
+[  1203 ms][BEAT    ] alive #7 (lowest priority)
+[  1403 ms][BEAT    ] alive #8 (lowest priority)
+[  1503 ms][BUSY    ] round 1: busy-wait START (no blocking!)
+[  1753 ms][BUSY    ] round 1: busy-wait END
+[  1753 ms][BEAT    ] alive #9 (lowest priority)
+[  1953 ms][BEAT    ] alive #10 (lowest priority)
+[  2153 ms][BEAT    ] alive #11 (lowest priority)
+[  2353 ms][BEAT    ] alive #12 (lowest priority)
+[  2553 ms][BEAT    ] alive #13 (lowest priority)
+[SIM] key    : pressed
+[  2643 ms][LED     ] OFF    [ ]
+[  2643 ms][POLL    ] KEY PRESSED #2 -> LED toggled
+[SIM] key    : released
+[  2723 ms][POLL    ] key released
+[  2753 ms][BEAT    ] alive #14 (lowest priority)
+[  2953 ms][BEAT    ] alive #15 (lowest priority)
+[  3154 ms][BEAT    ] alive #16 (lowest priority)
+[  3254 ms][BUSY    ] round 2: busy-wait START (no blocking!)
+[  3508 ms][BUSY    ] round 2: busy-wait END
+[  3514 ms][BEAT    ] alive #17 (lowest priority)
+[  3719 ms][BEAT    ] alive #18 (lowest priority)
+[  3923 ms][BEAT    ] alive #19 (lowest priority)
+[  4128 ms][BEAT    ] alive #20 (lowest priority)
+[SIM] key    : pressed
+[  4252 ms][LED     ] ON     [*]
+[  4254 ms][POLL    ] KEY PRESSED #3 -> LED toggled
+[  4329 ms][BEAT    ] alive #21 (lowest priority)
+[SIM] key    : released
+[  4335 ms][POLL    ] key released
+[  4534 ms][BEAT    ] alive #22 (lowest priority)
+[  4741 ms][BEAT    ] alive #23 (lowest priority)
+[  4945 ms][BEAT    ] alive #24 (lowest priority)
+[  5014 ms][BUSY    ] round 3: busy-wait START (no blocking!)
+[  5269 ms][BUSY    ] round 3: busy-wait END
+[  5273 ms][BEAT    ] alive #25 (lowest priority)
+[  5475 ms][BEAT    ] alive #26 (lowest priority)
+[  5678 ms][BEAT    ] alive #27 (lowest priority)
+[SIM] key    : pressed
+[  5864 ms][LED     ] OFF    [ ]
+[  5868 ms][POLL    ] KEY PRESSED #4 -> LED toggled
+[  5882 ms][BEAT    ] alive #28 (lowest priority)
+[SIM] key    : released
+[  5949 ms][POLL    ] key released
+[  6087 ms][BEAT    ] alive #29 (lowest priority)
+[  6292 ms][BEAT    ] alive #30 (lowest priority)
+[  6494 ms][BEAT    ] alive #31 (lowest priority)
+[  6695 ms][BEAT    ] alive #32 (lowest priority)
+[  6773 ms][BUSY    ] round 4: busy-wait START (no blocking!)
+[  7025 ms][BUSY    ] round 4: busy-wait END
+[  7027 ms][BEAT    ] alive #33 (lowest priority)
+[  7228 ms][BEAT    ] alive #34 (lowest priority)
+[  7432 ms][BEAT    ] alive #35 (lowest priority)
+[  7635 ms][BEAT    ] alive #36 (lowest priority)
+[  7842 ms][BEAT    ] alive #37 (lowest priority)
+
+[SIM] ----------------------------------------------------------
+[SIM] 8000 ms (simulated) elapsed, simulation finished. Bye!

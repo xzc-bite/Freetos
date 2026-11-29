@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Freetos/pc_sim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

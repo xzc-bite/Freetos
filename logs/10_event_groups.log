@@ -1,0 +1,27 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 10: AND-wait / OR-wait / rendezvous (xEventGroupSync).
+
+[     0 ms][APP     ] 2 event groups created; 9 tasks running
+[     2 ms][COORD   ] waiting for ALL 3 ready bits (AND)...
+[   202 ms][sync_A  ] arrived at rendezvous, waiting for others...
+[   402 ms][INIT    ] module ready, set bit 0x01
+[  1002 ms][INIT    ] module ready, set bit 0x02
+[  1202 ms][sync_B  ] arrived at rendezvous, waiting for others...
+[  1602 ms][COORD   ] all modules ready -> robot can start!
+[  1603 ms][INIT    ] module ready, set bit 0x04
+[  2202 ms][sync_C  ] arrived at rendezvous, waiting for others...
+[  2202 ms][sync_C  ] ALL arrived -> go together!
+[  2203 ms][sync_A  ] ALL arrived -> go together!
+[  2204 ms][sync_B  ] ALL arrived -> go together!
+[  3004 ms][ALARM   ] alarm #1: LOW_BATTERY (bits=0x10)
+[  3006 ms][INJECT  ] low battery alarm raised
+[  4511 ms][ALARM   ] alarm #2: OVERHEAT (bits=0x08)
+[  4515 ms][INJECT  ] overheat alarm raised
+
+[SIM] ----------------------------------------------------------
+[SIM] 7000 ms (simulated) elapsed, simulation finished. Bye!

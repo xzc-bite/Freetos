@@ -1,0 +1,49 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 07: 100 Hz IRQ fills a queue, PROCESS consumes it.
+[SIM] At ~2s HOG blocks the consumer for 300ms -> queue overflows.
+
+[     0 ms][APP     ] queue created: 8 items x 8 bytes; sampling at 100 Hz
+[     2 ms][PROCESS ] started, waiting for samples...
+[   201 ms][PROCESS ] 20 samples, avg=1009, pending=0, dropped=0
+[   401 ms][PROCESS ] 40 samples, avg=1029, pending=0, dropped=0
+[   601 ms][PROCESS ] 60 samples, avg=1049, pending=0, dropped=0
+[   801 ms][PROCESS ] 80 samples, avg=1069, pending=0, dropped=0
+[  1001 ms][PROCESS ] 100 samples, avg=1089, pending=0, dropped=0
+[  1201 ms][PROCESS ] 120 samples, avg=1009, pending=0, dropped=0
+[  1401 ms][PROCESS ] 140 samples, avg=1029, pending=0, dropped=0
+[  1601 ms][PROCESS ] 160 samples, avg=1049, pending=0, dropped=0
+[  1801 ms][PROCESS ] 180 samples, avg=1069, pending=0, dropped=0
+[  2001 ms][PROCESS ] 200 samples, avg=1089, pending=0, dropped=0
+[  2002 ms][HOG     ] I occupy the CPU for 300 ms (higher priority than PROCESS)
+[  2302 ms][HOG     ] released; dropped samples so far = 22
+[  2421 ms][PROCESS ] 220 samples, avg=1009, pending=0, dropped=22
+[  2621 ms][PROCESS ] 240 samples, avg=1029, pending=0, dropped=22
+[  2821 ms][PROCESS ] 260 samples, avg=1049, pending=0, dropped=22
+[  3025 ms][PROCESS ] 280 samples, avg=1069, pending=0, dropped=22
+[  3222 ms][PROCESS ] 300 samples, avg=1089, pending=0, dropped=22
+[  3423 ms][PROCESS ] 320 samples, avg=1009, pending=0, dropped=22
+[  3625 ms][PROCESS ] 340 samples, avg=1029, pending=0, dropped=22
+[  3826 ms][PROCESS ] 360 samples, avg=1049, pending=0, dropped=22
+[  4026 ms][PROCESS ] 380 samples, avg=1069, pending=0, dropped=22
+[  4226 ms][PROCESS ] 400 samples, avg=1089, pending=0, dropped=22
+[  4430 ms][PROCESS ] 420 samples, avg=1009, pending=0, dropped=22
+[  4633 ms][PROCESS ] 440 samples, avg=1029, pending=0, dropped=22
+[  4835 ms][PROCESS ] 460 samples, avg=1049, pending=0, dropped=22
+[  5033 ms][PROCESS ] 480 samples, avg=1069, pending=0, dropped=22
+[  5236 ms][PROCESS ] 500 samples, avg=1089, pending=0, dropped=22
+[  5436 ms][PROCESS ] 520 samples, avg=1009, pending=0, dropped=22
+[  5637 ms][PROCESS ] 540 samples, avg=1029, pending=0, dropped=22
+[  5833 ms][PROCESS ] 560 samples, avg=1049, pending=0, dropped=22
+[  6034 ms][PROCESS ] 580 samples, avg=1069, pending=0, dropped=22
+[  6236 ms][PROCESS ] 600 samples, avg=1089, pending=0, dropped=22
+[  6436 ms][PROCESS ] 620 samples, avg=1009, pending=0, dropped=22
+[  6636 ms][PROCESS ] 640 samples, avg=1029, pending=0, dropped=22
+[  6838 ms][PROCESS ] 660 samples, avg=1049, pending=0, dropped=22
+
+[SIM] ----------------------------------------------------------
+[SIM] 7000 ms (simulated) elapsed, simulation finished. Bye!

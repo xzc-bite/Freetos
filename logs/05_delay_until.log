@@ -1,0 +1,48 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 05: compare DRIFT (period ~120ms) with EXACT (~100ms).
+
+[     0 ms][APP     ] target period=100 ms, workload=20 ms, 16 cycles
+[     2 ms][DRIFT   ] started: vTaskDelay(100 ms) + 20 ms work
+[    15 ms][EXACT   ] started: vTaskDelayUntil(&t, 100 ms) + 20 ms work
+[    22 ms][DRIFT   ] cycle  1  t=   22 ms  delta=  0 ms
+[    35 ms][EXACT   ] cycle  1  t=   35 ms  delta=  0 ms
+[   135 ms][EXACT   ] cycle  2  t=  135 ms  delta=100 ms
+[   142 ms][DRIFT   ] cycle  2  t=  142 ms  delta=120 ms
+[   235 ms][EXACT   ] cycle  3  t=  235 ms  delta=100 ms
+[   262 ms][DRIFT   ] cycle  3  t=  262 ms  delta=120 ms
+[   335 ms][EXACT   ] cycle  4  t=  335 ms  delta=100 ms
+[   382 ms][DRIFT   ] cycle  4  t=  382 ms  delta=120 ms
+[   435 ms][EXACT   ] cycle  5  t=  435 ms  delta=100 ms
+[   503 ms][DRIFT   ] cycle  5  t=  503 ms  delta=121 ms
+[   535 ms][EXACT   ] cycle  6  t=  535 ms  delta=100 ms
+[   624 ms][DRIFT   ] cycle  6  t=  624 ms  delta=121 ms
+[   635 ms][EXACT   ] cycle  7  t=  635 ms  delta=100 ms
+[   735 ms][EXACT   ] cycle  8  t=  735 ms  delta=100 ms
+[   744 ms][DRIFT   ] cycle  7  t=  744 ms  delta=120 ms
+[   835 ms][EXACT   ] cycle  9  t=  835 ms  delta=100 ms
+[   864 ms][DRIFT   ] cycle  8  t=  864 ms  delta=120 ms
+[   935 ms][EXACT   ] cycle 10  t=  935 ms  delta=100 ms
+[   984 ms][DRIFT   ] cycle  9  t=  984 ms  delta=120 ms
+[  1035 ms][EXACT   ] cycle 11  t= 1035 ms  delta=100 ms
+[  1104 ms][DRIFT   ] cycle 10  t= 1104 ms  delta=120 ms
+[  1135 ms][EXACT   ] cycle 12  t= 1135 ms  delta=100 ms
+[  1224 ms][DRIFT   ] cycle 11  t= 1224 ms  delta=120 ms
+[  1235 ms][EXACT   ] cycle 13  t= 1235 ms  delta=100 ms
+[  1335 ms][EXACT   ] cycle 14  t= 1335 ms  delta=100 ms
+[  1346 ms][DRIFT   ] cycle 12  t= 1346 ms  delta=122 ms
+[  1435 ms][EXACT   ] cycle 15  t= 1435 ms  delta=100 ms
+[  1466 ms][DRIFT   ] cycle 13  t= 1466 ms  delta=120 ms
+[  1535 ms][EXACT   ] cycle 16  t= 1535 ms  delta=100 ms
+[  1586 ms][DRIFT   ] cycle 14  t= 1586 ms  delta=120 ms
+[  1615 ms][EXACT   ] SUMMARY: 16 cycles, average period=100 ms (target 100 ms)
+[  1706 ms][DRIFT   ] cycle 15  t= 1706 ms  delta=120 ms
+[  1826 ms][DRIFT   ] cycle 16  t= 1826 ms  delta=120 ms
+[  1926 ms][DRIFT   ] SUMMARY: 16 cycles, average period=120 ms (target 100 ms)
+
+[SIM] ----------------------------------------------------------
+[SIM] 5000 ms (simulated) elapsed, simulation finished. Bye!

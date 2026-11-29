@@ -1,0 +1,3 @@
+D:\cmake-4.3.3-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\14_critical_section.dir/objects.a
+D:\MinGW\mingw64\bin\ar.exe qc CMakeFiles\14_critical_section.dir/objects.a @CMakeFiles\14_critical_section.dir\objects1.rsp
+D:\MinGW\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\14_critical_section.dir/objects.a -Wl,--no-whole-archive -o D:\Freetos\pc_sim\bin\14_critical_section.exe -Wl,--out-implib,lib14_critical_section.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\14_critical_section.dir\linkLibs.rsp

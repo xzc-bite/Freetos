@@ -1,0 +1,33 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 06: a 50 Hz simulated IRQ notifies HANDLER every 500 ms.
+[SIM] Watch how the ISR stays short and the work runs in task context.
+
+[     0 ms][APP     ] timer IRQ at 50 Hz registered; ISR only notifies, task does the work
+[     2 ms][HANDLER ] started (highest priority), waiting for notifications
+[     2 ms][REPORT  ] 1 second passed: 0 IRQs, 0 notifications sent
+[   500 ms][HANDLER ] deferred job #1 done, irq_count=25
+[  1000 ms][HANDLER ] deferred job #2 done, irq_count=50
+[  1002 ms][REPORT  ] 1 second passed: 50 IRQs, 2 notifications sent
+[  1500 ms][HANDLER ] deferred job #3 done, irq_count=75
+[  2000 ms][HANDLER ] deferred job #4 done, irq_count=100
+[  2002 ms][REPORT  ] 1 second passed: 100 IRQs, 4 notifications sent
+[  2500 ms][HANDLER ] deferred job #5 done, irq_count=125
+[  3002 ms][HANDLER ] deferred job #6 done, irq_count=150
+[  3011 ms][REPORT  ] 1 second passed: 150 IRQs, 6 notifications sent
+[  3504 ms][HANDLER ] deferred job #7 done, irq_count=175
+[  4003 ms][HANDLER ] deferred job #8 done, irq_count=200
+[  4013 ms][REPORT  ] 1 second passed: 200 IRQs, 8 notifications sent
+[  4500 ms][HANDLER ] deferred job #9 done, irq_count=225
+[  5002 ms][HANDLER ] deferred job #10 done, irq_count=250
+[  5016 ms][REPORT  ] 1 second passed: 250 IRQs, 10 notifications sent
+[  5503 ms][HANDLER ] deferred job #11 done, irq_count=275
+[  6004 ms][HANDLER ] deferred job #12 done, irq_count=300
+[  6020 ms][REPORT  ] 1 second passed: 300 IRQs, 12 notifications sent
+
+[SIM] ----------------------------------------------------------
+[SIM] 6000 ms (simulated) elapsed, simulation finished. Bye!

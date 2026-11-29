@@ -1,0 +1,101 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 15: a mini embodied-AI robot control pipeline.
+[SIM] ISR -> sensor -> fusion -> decision -> motor (+ watchdog, log).
+[SIM] At ~5s the uplink drops; expect a WATCHDOG timeout.
+
+[     0 ms][APP     ] robot pipeline ready: ISR -> sensor -> fusion -> decision -> motor
+[     2 ms][DECISION] not ready yet (bits=0x00), skip this cycle
+[     2 ms][LOG     ] dist=0 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[   102 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[   102 ms][COMM    ] uplink established (COMM_READY set)
+[   202 ms][LED     ] ON     [*]
+[   400 ms][FUSION  ] 20 samples, avg distance=784 mm
+[   502 ms][LED     ] OFF    [ ]
+[   602 ms][LED     ] ON     [*]
+[   800 ms][FUSION  ] 40 samples, avg distance=724 mm
+[  1002 ms][LOG     ] dist=294 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  1110 ms][MOTOR   ] 10 commands applied, L=60 R=60
+[  1110 ms][DECISION] #10 dist=479 mm -> cmd=(60,60)
+[  1200 ms][FUSION  ] 60 samples, avg distance=664 mm
+[  1410 ms][LED     ] OFF    [ ]
+[  1510 ms][LED     ] ON     [*]
+[  1600 ms][FUSION  ] 80 samples, avg distance=604 mm
+[  1810 ms][LED     ] OFF    [ ]
+[  1910 ms][LED     ] ON     [*]
+[  2000 ms][FUSION  ] 100 samples, avg distance=544 mm
+[  2003 ms][LOG     ] dist=544 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  2110 ms][MOTOR   ] 20 commands applied, L=60 R=60
+[  2110 ms][DECISION] #20 dist=729 mm -> cmd=(60,60)
+[  2400 ms][FUSION  ] 120 samples, avg distance=484 mm
+[  2710 ms][LED     ] OFF    [ ]
+[  2801 ms][FUSION  ] 140 samples, avg distance=424 mm
+[  2810 ms][LED     ] ON     [*]
+[  3017 ms][LOG     ] dist=794 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  3123 ms][LED     ] OFF    [ ]
+[  3123 ms][MOTOR   ] 30 commands applied, L=0 R=0
+[  3123 ms][DECISION] #30 dist=179 mm -> cmd=(0,0)
+[  3203 ms][FUSION  ] 160 samples, avg distance=364 mm
+[  3234 ms][LED     ] ON     [*]
+[  3557 ms][LED     ] OFF    [ ]
+[  3609 ms][FUSION  ] 180 samples, avg distance=304 mm
+[  3672 ms][LED     ] ON     [*]
+[  3999 ms][LED     ] OFF    [ ]
+[  4007 ms][FUSION  ] 200 samples, avg distance=244 mm
+[  4018 ms][LOG     ] dist=244 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  4113 ms][LED     ] ON     [*]
+[  4222 ms][MOTOR   ] 40 commands applied, L=60 R=60
+[  4223 ms][DECISION] #40 dist=614 mm -> cmd=(60,60)
+[  4411 ms][FUSION  ] 220 samples, avg distance=184 mm
+[  4441 ms][LED     ] OFF    [ ]
+[  4548 ms][LED     ] ON     [*]
+[  4817 ms][FUSION  ] 240 samples, avg distance=324 mm
+[  4877 ms][LED     ] OFF    [ ]
+[  4986 ms][LED     ] ON     [*]
+[  5022 ms][LOG     ] dist=494 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  5103 ms][COMM    ] uplink LOST (bit cleared) -> decision will stall
+[  5204 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5214 ms][FUSION  ] 260 samples, avg distance=664 mm
+[  5306 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5417 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5518 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5605 ms][WATCHDOG] *** control loop stalled for 500 ms! ***
+[  5617 ms][FUSION  ] 280 samples, avg distance=804 mm
+[  5621 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5726 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5843 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  5946 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  6012 ms][FUSION  ] 300 samples, avg distance=744 mm
+[  6026 ms][LOG     ] dist=744 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  6063 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  6166 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  6278 ms][DECISION] not ready yet (bits=0x01), skip this cycle
+[  6278 ms][COMM    ] uplink RESTORED
+[  6419 ms][FUSION  ] 320 samples, avg distance=684 mm
+[  6498 ms][MOTOR   ] 50 commands applied, L=60 R=60
+[  6498 ms][DECISION] #50 dist=832 mm -> cmd=(60,60)
+[  6604 ms][LED     ] OFF    [ ]
+[  6720 ms][LED     ] ON     [*]
+[  6815 ms][FUSION  ] 340 samples, avg distance=624 mm
+[  7032 ms][LOG     ] dist=194 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  7046 ms][LED     ] OFF    [ ]
+[  7161 ms][LED     ] ON     [*]
+[  7220 ms][FUSION  ] 360 samples, avg distance=564 mm
+[  7485 ms][LED     ] OFF    [ ]
+[  7604 ms][LED     ] ON     [*]
+[  7604 ms][MOTOR   ] 60 commands applied, L=60 R=60
+[  7604 ms][DECISION] #60 dist=467 mm -> cmd=(60,60)
+[  7619 ms][FUSION  ] 380 samples, avg distance=504 mm
+[  8026 ms][FUSION  ] 400 samples, avg distance=444 mm
+[  8044 ms][LOG     ] dist=444 mm mode=0 | sensorQ=0 cmdQ=0 | heap=4179944 B
+[  8417 ms][FUSION  ] 420 samples, avg distance=384 mm
+[  8701 ms][MOTOR   ] 70 commands applied, L=60 R=60
+[  8701 ms][DECISION] #70 dist=665 mm -> cmd=(60,60)
+[  8825 ms][FUSION  ] 440 samples, avg distance=324 mm
+
+[SIM] ----------------------------------------------------------
+[SIM] 9000 ms (simulated) elapsed, simulation finished. Bye!

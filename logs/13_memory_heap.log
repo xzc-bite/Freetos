@@ -1,0 +1,35 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 13: watch the HEAP numbers after each create/delete.
+
+[     0 ms][APP     ] heap_4 is used by the simulator; configTOTAL_HEAP_SIZE = 4194304 bytes
+[     2 ms][HEAP    ] start                  free=4192032  min_ever_free=4192032
+[     2 ms][HEAP    ] after queue create     free=4191816  min_ever_free=4191816
+[     2 ms][HEAP    ] after queue delete     free=4192032  min_ever_free=4191816
+[   403 ms][HEAP    ] after malloc 512B      free=4191504  min_ever_free=4191504
+[   403 ms][HEAP    ] after free             free=4192032  min_ever_free=4191504
+[   803 ms][HEAP    ] static task cost from heap = 0 bytes (should be 0)
+[   803 ms][HEAP    ] after static task      free=4192032  min_ever_free=4191504
+[   803 ms][STATIC  ] alive #1 (my stack is a global array, not heap)
+[  1203 ms][TEMP    ] dynamic task alive, then I delete myself
+[  1253 ms][TEMP    ] dynamic task alive, then I delete myself
+[  1303 ms][TEMP    ] dynamic task alive, then I delete myself
+[  1353 ms][TEMP    ] dynamic task alive, then I delete myself
+[  1403 ms][TEMP    ] dynamic task alive, then I delete myself
+[  1453 ms][HEAP    ] after 5 create/delete cycles: heap delta = 0 bytes
+[  1453 ms][HEAP    ] after create/delete    free=4192032  min_ever_free=4189776
+[  1453 ms][STACK   ] my high water mark = 253 words (never used more than the rest)
+[  1453 ms][STACK   ] static task high water mark = 253 words
+[  1453 ms][MEM     ] Done. See docs/13 for heap_1 ~ heap_5 comparison.
+[  1803 ms][STATIC  ] alive #2 (my stack is a global array, not heap)
+[  2803 ms][STATIC  ] alive #3 (my stack is a global array, not heap)
+[  3803 ms][STATIC  ] alive #4 (my stack is a global array, not heap)
+[  4806 ms][STATIC  ] alive #5 (my stack is a global array, not heap)
+[  5809 ms][STATIC  ] alive #6 (my stack is a global array, not heap)
+
+[SIM] ----------------------------------------------------------
+[SIM] 6000 ms (simulated) elapsed, simulation finished. Bye!

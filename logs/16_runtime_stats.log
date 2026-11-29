@@ -1,0 +1,107 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] Chapter 16: vTaskList / run-time stats / stack high water mark.
+
+[     0 ms][APP     ] vTaskList / vTaskGetRunTimeStats / stack high water mark demo
+[     2 ms][WORKER  ] normal work #1
+[   302 ms][WORKER  ] normal work #2
+[   602 ms][WORKER  ] normal work #3
+[   902 ms][WORKER  ] normal work #4
+[  1202 ms][WORKER  ] normal work #5
+[  1502 ms][WORKER  ] normal work #6
+[  1802 ms][WORKER  ] normal work #7
+
+===== Task list (round 1) =====
+stats                  	X	2	253	1
+IDLE                   	R	0	253	4
+worker                 	B	2	253	3
+busy                   	B	3	253	2
+Tmr Svc                	B	31	253	5
+===== Run time stats =====
+stats                  	2728		<1%
+IDLE                   	20004697		99%
+worker                 	3679		<1%
+busy                   	1097		<1%
+Tmr Svc                	10928		<1%
+===== Stack high water mark =====
+  stats=253  busy=253  worker=253  (words)
+  idle-hook loops in last 2000 ms = 1024
+  free heap = 4187520 bytes
+[  2102 ms][WORKER  ] normal work #8
+[  2402 ms][WORKER  ] normal work #9
+[  2702 ms][WORKER  ] normal work #10
+[  3005 ms][BUSY    ] burning CPU for 400 ms (watch the run-time stats)
+[  3413 ms][WORKER  ] normal work #11
+[  3716 ms][WORKER  ] normal work #12
+[  4017 ms][WORKER  ] normal work #13
+
+===== Task list (round 2) =====
+stats                  	X	2	253	1
+IDLE                   	R	0	253	4
+worker                 	B	2	253	3
+busy                   	B	3	253	2
+Tmr Svc                	B	31	253	5
+===== Run time stats =====
+stats                  	10523		<1%
+IDLE                   	36015672		89%
+worker                 	8445		<1%
+busy                   	4098112		10%
+Tmr Svc                	10928		<1%
+===== Stack high water mark =====
+  stats=253  busy=253  worker=253  (words)
+  idle-hook loops in last 2000 ms = 540
+  free heap = 4187520 bytes
+[  4318 ms][WORKER  ] normal work #14
+[  4623 ms][WORKER  ] normal work #15
+[  4925 ms][WORKER  ] normal work #16
+[  5230 ms][WORKER  ] normal work #17
+[  5533 ms][WORKER  ] normal work #18
+[  5838 ms][WORKER  ] normal work #19
+
+===== Task list (round 3) =====
+stats                  	X	2	253	1
+IDLE                   	R	0	253	4
+worker                 	B	2	253	3
+busy                   	B	3	253	2
+Tmr Svc                	B	31	253	5
+===== Run time stats =====
+stats                  	12945		<1%
+IDLE                   	56043912		93%
+worker                 	20527		<1%
+busy                   	4098112		6%
+Tmr Svc                	10928		<1%
+===== Stack high water mark =====
+  stats=253  busy=253  worker=253  (words)
+  idle-hook loops in last 2000 ms = 128
+  free heap = 4187520 bytes
+[  6142 ms][WORKER  ] normal work #20
+[  6413 ms][BUSY    ] burning CPU for 400 ms (watch the run-time stats)
+[  6821 ms][WORKER  ] normal work #21
+[  7121 ms][WORKER  ] normal work #22
+[  7424 ms][WORKER  ] normal work #23
+[  7726 ms][WORKER  ] normal work #24
+
+===== Task list (round 4) =====
+stats                  	X	2	253	1
+IDLE                   	R	0	253	4
+worker                 	B	2	253	3
+busy                   	B	3	253	2
+Tmr Svc                	B	31	253	5
+===== Run time stats =====
+worker                 	28317		<1%
+stats                  	22264		<1%
+IDLE                   	72186985		89%
+busy                   	8064729		10%
+Tmr Svc                	10928		<1%
+===== Stack high water mark =====
+  stats=253  busy=253  worker=253  (words)
+  idle-hook loops in last 2000 ms = 104
+  free heap = 4187520 bytes
+[  8031 ms][WORKER  ] normal work #25
+
+[SIM] ----------------------------------------------------------
+[SIM] 8000 ms (simulated) elapsed, simulation finished. Bye!

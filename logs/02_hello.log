@@ -1,0 +1,47 @@
+==================================================================
+ FreeRTOS PC Simulator   (Kernel V11.3.3, 1 tick = 1 ms)
+ NOTE: timings are approximate because this runs on Windows.
+==================================================================
+
+
+[SIM] This example needs no simulated peripherals. Just watch the two tasks run.
+
+[     0 ms][APP     ] 2 tasks created, waiting for scheduler to start...
+[     2 ms][HELLO   ] task started, my name is "hello", priority=2
+[     2 ms][HELLO   ] Hello FreeRTOS! count=1
+[     2 ms][LED     ] task started, I blink the LED every 500 ms
+[     2 ms][LED     ] ON     [*]
+[     2 ms][LED     ] toggle, count=1
+[   502 ms][LED     ] OFF    [ ]
+[   502 ms][LED     ] toggle, count=2
+[  1002 ms][HELLO   ] Hello FreeRTOS! count=2
+[  1002 ms][LED     ] ON     [*]
+[  1002 ms][LED     ] toggle, count=3
+[  1502 ms][LED     ] OFF    [ ]
+[  1502 ms][LED     ] toggle, count=4
+[  2002 ms][HELLO   ] Hello FreeRTOS! count=3
+[  2002 ms][LED     ] ON     [*]
+[  2002 ms][LED     ] toggle, count=5
+[  2502 ms][LED     ] OFF    [ ]
+[  2502 ms][LED     ] toggle, count=6
+[  3002 ms][HELLO   ] Hello FreeRTOS! count=4
+[  3006 ms][LED     ] ON     [*]
+[  3006 ms][LED     ] toggle, count=7
+[  3507 ms][LED     ] OFF    [ ]
+[  3508 ms][LED     ] toggle, count=8
+[  4006 ms][HELLO   ] Hello FreeRTOS! count=5
+[  4009 ms][LED     ] ON     [*]
+[  4012 ms][LED     ] toggle, count=9
+[  4515 ms][LED     ] OFF    [ ]
+[  4518 ms][LED     ] toggle, count=10
+[  5007 ms][HELLO   ] Hello FreeRTOS! count=6
+[  5018 ms][LED     ] ON     [*]
+[  5019 ms][LED     ] toggle, count=11
+[  5519 ms][LED     ] OFF    [ ]
+[  5520 ms][LED     ] toggle, count=12
+[  6015 ms][HELLO   ] Hello FreeRTOS! count=7
+[  6021 ms][LED     ] ON     [*]
+[  6023 ms][LED     ] toggle, count=13
+
+[SIM] ----------------------------------------------------------
+[SIM] 6000 ms (simulated) elapsed, simulation finished. Bye!

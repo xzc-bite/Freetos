@@ -1,0 +1,3 @@
+D:\cmake-4.3.3-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\07_queue_imu.dir/objects.a
+D:\MinGW\mingw64\bin\ar.exe qc CMakeFiles\07_queue_imu.dir/objects.a @CMakeFiles\07_queue_imu.dir\objects1.rsp
+D:\MinGW\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\07_queue_imu.dir/objects.a -Wl,--no-whole-archive -o D:\Freetos\pc_sim\bin\07_queue_imu.exe -Wl,--out-implib,lib07_queue_imu.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\07_queue_imu.dir\linkLibs.rsp

@@ -1,0 +1,3 @@
+D:\cmake-4.3.3-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\15_robot_controller.dir/objects.a
+D:\MinGW\mingw64\bin\ar.exe qc CMakeFiles\15_robot_controller.dir/objects.a @CMakeFiles\15_robot_controller.dir\objects1.rsp
+D:\MinGW\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\15_robot_controller.dir/objects.a -Wl,--no-whole-archive -o D:\Freetos\pc_sim\bin\15_robot_controller.exe -Wl,--out-implib,lib15_robot_controller.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\15_robot_controller.dir\linkLibs.rsp
